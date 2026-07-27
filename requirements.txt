@@ -1,4 +1,4 @@
-fastapi==0.139.0   # 0.115.0 → 0.138.1: allows the patched starlette 1.x line
+fastapi==0.139.2   # 0.115.0 → 0.138.1: allows the patched starlette 1.x line
 # starlette pinned to a release that clears all known advisories (PYSEC-2026-161/
 # 248/249, CVE-2025-54121/62727, CVE-2026-48817/48818, CVE-2024-47874).
 starlette==1.3.1
